@@ -27,7 +27,15 @@ Tip: to start Clip5 more easily, right-click `Clip5.exe` and choose **Pin to Sta
 2. Drag `Clip5.app` into your **Applications** folder.
 3. The first time you open it, macOS warns that it can't verify the developer, because Clip5 isn't signed by Apple. Click **Done**, then open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to the message about Clip5. You only need to do this once.
 
-**To update**, drag the new `Clip5.app` into **Applications** and choose **Replace**.
+   **Or use Terminal instead:** after moving Clip5 to **Applications**, open **Terminal** and run this command. It removes the "downloaded from the internet" flag that triggers the warning, so Clip5 opens normally:
+
+   ```sh
+   xattr -dr com.apple.quarantine /Applications/Clip5.app
+   ```
+
+   Run it again after each update, because the new download carries the flag too.
+
+**To update**, drag the new `Clip5.app` into **Applications** and choose **Replace**. You'll see the warning again, so use either fix from step 3.
 
 Moving the program doesn't affect your saved text. That's stored separately, as described below.
 

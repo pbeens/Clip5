@@ -2,6 +2,13 @@
 
 Program-related prompts, newest first. Paraphrased; not a transcript.
 
+## 2026-12-03T09:25
+
+- **Goal:** Give Mac users a Terminal alternative to the Gatekeeper "Open Anyway" steps.
+- **Prompt:** Asked whether a Terminal command can authorize the unsigned Clip5.app instead of going through System Settings, and to add it to the README and the release notes.
+- **Host:** m4-mini
+- **Context:** `xattr -dr com.apple.quarantine /Applications/Clip5.app` added to README (install and update steps), RELEASE_NOTES.md, and website/index.qmd.
+
 ## 2026-10-23T11:20
 
 - **Goal:** Fix the macOS bundle build.

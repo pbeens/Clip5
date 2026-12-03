@@ -58,6 +58,10 @@ Type or paste text into any of the five slots. Click **Copy** beside a slot to p
   Because Clip5 isn't code-signed, Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 - **macOS** (Apple Silicon and Intel): download `Clip5-1.0.0-macos.zip`, double-click it to unzip, and drag `Clip5.app` into your **Applications** folder.
   The first time you open it, macOS can't verify the developer. Click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+  Or skip the warning by running this in **Terminal** after moving Clip5 to **Applications**:
+  ```
+  xattr -dr com.apple.quarantine /Applications/Clip5.app
+  ```
 
 To update later, replace `Clip5.exe` or `Clip5.app` with the new version. Your saved text and settings are kept.
 
