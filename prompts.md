@@ -2,6 +2,13 @@
 
 Program-related prompts, newest first. Paraphrased; not a transcript.
 
+## 2026-12-03T09:40
+
+- **Goal:** Offer direct download links.
+- **Prompt:** Add direct download links for each platform alongside the existing link to the Releases page.
+- **Host:** m4-mini
+- **Context:** Versioned v1.0.0 asset URLs (verified 200) in README, RELEASE_NOTES.md, and website/index.qmd; release skill step 5 now says to update them each release.
+
 ## 2026-12-03T09:25
 
 - **Goal:** Give Mac users a Terminal alternative to the Gatekeeper "Open Anyway" steps.

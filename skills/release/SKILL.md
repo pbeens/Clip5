@@ -29,7 +29,7 @@ Publish a new version of Clip5: bump the version, finalize the changelog, build 
 2. Set `version` in `Cargo.toml`.
 3. In `CHANGELOG.md`, rename `## [Unreleased]` to `## [<version>] - <YYYY-MM-DD>`, and add a `[<version>]: https://github.com/pbeens/Clip5/releases/tag/v<version>` link at the bottom. Don't leave an empty `[Unreleased]` section.
 4. Update `RELEASE_NOTES.md` for this version: tag, title, file names, and a description built from the changelog section.
-5. Update the version or download details on the website in `website/` if needed, then run `quarto render website`.
+5. Update the direct download links (version in the URL and file name) in `README.md`, `RELEASE_NOTES.md`, and `website/index.qmd`, plus any other version or download details on the website, then run `quarto render website`.
 6. Run `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test`, and `powershell -ExecutionPolicy Bypass -File scripts/build_windows.ps1` on Windows. Launch the `.exe` and smoke-test it: type, copy, clear, quit, relaunch, check the text is still there.
 7. **Ask for approval**, then commit: `Release v<version>`.
 8. On the Mac: follow the README section "Building the release files → macOS" (pull, `bash scripts/build_macos.sh`, smoke-test).

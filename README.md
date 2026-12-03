@@ -8,7 +8,12 @@ Current version: **1.0.0**. See [CHANGELOG.md](CHANGELOG.md) for what's new.
 
 ## Download
 
-Get the latest version from the [Releases page](https://github.com/pbeens/Clip5/releases).
+Download version 1.0.0 directly:
+
+- **Windows:** [Clip5-1.0.0-windows.zip](https://github.com/pbeens/Clip5/releases/download/v1.0.0/Clip5-1.0.0-windows.zip)
+- **macOS** (Apple Silicon and Intel): [Clip5-1.0.0-macos.zip](https://github.com/pbeens/Clip5/releases/download/v1.0.0/Clip5-1.0.0-macos.zip)
+
+Or see all versions on the [Releases page](https://github.com/pbeens/Clip5/releases).
 
 ### Windows
 

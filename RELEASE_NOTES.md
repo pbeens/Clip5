@@ -54,9 +54,9 @@ Type or paste text into any of the five slots. Click **Copy** beside a slot to p
 
 #### Download
 
-- **Windows:** download `Clip5-1.0.0-windows.zip`, right-click it, and choose **Extract All**. `Clip5.exe` is a standalone program with nothing to install: move it wherever you like and double-click it.
+- **Windows:** download [`Clip5-1.0.0-windows.zip`](https://github.com/pbeens/Clip5/releases/download/v1.0.0/Clip5-1.0.0-windows.zip), right-click it, and choose **Extract All**. `Clip5.exe` is a standalone program with nothing to install: move it wherever you like and double-click it.
   Because Clip5 isn't code-signed, Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
-- **macOS** (Apple Silicon and Intel): download `Clip5-1.0.0-macos.zip`, double-click it to unzip, and drag `Clip5.app` into your **Applications** folder.
+- **macOS** (Apple Silicon and Intel): download [`Clip5-1.0.0-macos.zip`](https://github.com/pbeens/Clip5/releases/download/v1.0.0/Clip5-1.0.0-macos.zip), double-click it to unzip, and drag `Clip5.app` into your **Applications** folder.
   The first time you open it, macOS can't verify the developer. Click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
   Or skip the warning by running this in **Terminal** after moving Clip5 to **Applications**:
   ```
